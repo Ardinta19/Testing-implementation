@@ -23,7 +23,7 @@ SPKK berbasis web dengan hak akses user (mahasiswa, dosen/staf) dan admin. Versi
 ## 5. Peran
 | Peran | Aktivitas utama |
 |---|---|
-| Koordinator (Mu’ammar Rafi) | Memantau progres, memutuskan prioritas, menyetujui versi final |
+| Koordinator (Mu’ammar Rafi) | Memantau progres sistem, memutuskan prioritas, menyetujui versi final |
 | Tester (Septian Zaki Pratama) | Eksekusi black-box, mencatat hasil aktual dan bukti |
 | Test Planner/QA (Nursella Zakia Rahmah) | Test plan, test case, RTTM, rancangan white box |
 | Developer (Ardinata Saputra) | Lingkungan uji, skrip white box, menelusuri penyebab defect |
