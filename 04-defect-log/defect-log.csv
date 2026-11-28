@@ -1,7 +1,0 @@
-"ID","Temuan","Jenis","Severity","Owner","Status","Bukti","Test case"
-"D-01","Batas ukuran foto berbeda: SRS 5 MB, validasi aplikasi dan UAT 2 MB","Spesifikasi","Medium","Ardinata Saputra","Open","EV-01 (Batasan), EV-02 §4.6, EV-06, EV-07","EDG-03, EDG-04"
-"D-02","Bukti visual tidak tersedia untuk 4 dari 18 test case (POS-03 sampai POS-06)","Bukti pengujian","Medium","Septian Zaki Pratama","Open","EV-02 Lampiran A (EV-03 sampai EV-07)","POS-03 s.d. POS-06"
-"D-03","Boundary hanya satu sisi: sesi diuji di 30m1s (tanpa 29m59s/30m), judul diuji di 255 (tanpa 256)","Desain test case","Low","Nursella Zakia Rahmah","Open","EV-06, EV-07","EDG-05, EDG-06"
-"D-04","Dokumentasi tidak konsisten: laporan menyebut Laravel 11/PHP 8.6, charter Laravel 13/PHP 8.4+; sesi kedaluwarsa ditulis ""login kembali"", lembar UAT mencatat Landing Page","Dokumentasi","Low","Muhammad Alparabi","Open","EV-01 (Platform), EV-02 §5 dan §4.3, EV-07","EDG-05"
-"D-05","Penolakan validasi (49 karakter, foto 2,1 MB) hanya tercatat ""kembali ke form kosong"": alasan penolakan tidak tercatat dan isian tidak dipertahankan","Usability (observasi)","Low","Ardinata Saputra","Open","EV-06, EV-07","EDG-02, EDG-04"
-"D-06","Kriteria ""respons < 5 detik"" tidak diukur; hasil hanya dicatat ""cepat""","Pengukuran","Low","Septian Zaki Pratama","Open","EV-06","EDG-03"
